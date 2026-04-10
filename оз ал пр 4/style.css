@@ -1,0 +1,22 @@
+*{
+	padding: 0;
+	margin: 0 auto;
+}
+.block{
+	width: 400px;
+	height: auto;
+	border: 1px solid red;
+	border-radius: 15px;
+padding: 20px;
+justify-content: center;
+background-color: rgb(158, 158, 225);
+}
+.img-w{
+	display: flex;
+
+
+}
+
+
+
+

@@ -1,0 +1,62 @@
+.burger{
+	width: 100px;
+	height: 30px;
+	border:none;
+	background-color: rgb(220, 255, 21);
+	color: black;
+	font-size: 25px;
+	font-weight: 700;
+	border-radius: 20px;
+
+}
+.pizza{
+	width: 100px;
+	height: 30px;
+	border:none;
+	background-color: rgb(10, 72, 28);
+	color: rgb(164, 61, 61);
+	font-size: 25px;
+	font-weight: 700;
+	border-radius: 20px;
+	
+}
+.cola{
+	width: 100px;
+	height: 30px;
+	border:none;
+	background-color: rgb(3, 21, 53);
+	color: rgb(210, 183, 183);
+	font-size: 25px;
+	font-weight: 700;
+	border-radius: 20px;
+	
+}
+
+.buttons{
+ width: 450px;
+ height: 100px;
+ border: none;
+ border-radius: 10px;
+ margin-top: 100px;
+ margin-left: 500px;
+ display: flex;
+ justify-content: space-between;
+ padding-top: 25px;
+ padding-left: 10px;
+ padding-right: 10px;
+ background-color: antiquewhite;
+}
+.menu{
+	width: 350px;
+	height: 100px;
+	border-radius: 30px;
+	background-color: antiquewhite;
+	color: blue;
+	font-size: 35px;
+	font-weight: 800;
+	text-align: center;
+	margin-top: 200px;
+	margin-left: 550px;
+	
+
+}
